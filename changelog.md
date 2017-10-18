@@ -2,6 +2,64 @@
 # Change Log for krail-i18n
 
 
+# [0.10.1.0](https://github.com/davidsowerby/krail-i18n/tree/) (2017-10-18)
+
+## Summary
+
+- Fix [2](https://github.com/davidsowerby/krail-i18n/issues/2) OptionContext no longer parameterized
+- Correct gradle.properties
+- Updated dependencies
+
+
+## Issues closed
+
+### Fixes
+- [2](https://github.com/davidsowerby/krail-i18n/issues/2) KayTee build: Unit Test failed
+ 
+
+
+## Detail
+
+Fix [2](https://github.com/davidsowerby/krail-i18n/issues/2) OptionContext no longer parameterized
+
+
+---
+
+Correct gradle.properties
+
+
+---
+
+Updated dependencies
+
+
+---
+---
+
+# [0.10.0.0.c625203](https://github.com/davidsowerby/krail-i18n/tree/0.10.0.0.c625203) (2017-08-21)
+
+## Summary
+
+- InMemory classes added
+- Removed duplicate dependency (already available through option-api).  Enabled change log
+
+
+## Issues closed
+   None
+
+## Detail
+
+InMemory classes added
+
+
+---
+
+Removed duplicate dependency (already available through option-api).  Enabled change log
+
+
+---
+---
+
 # [0.9.0.0.396c513](https://github.com/davidsowerby/krail-i18n/tree/0.9.0.0.396c513) (2017-08-21)
 
 ## Summary
