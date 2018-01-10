@@ -2,7 +2,31 @@
 # Change Log for krail-i18n
 
 
-# [0.10.3.0](https://github.com/davidsowerby/krail-i18n/tree/) (2017-10-21)
+# [0.10.5.0](https://github.com/davidsowerby/krail-i18n/tree/) (2018-01-10)
+
+## Summary
+
+- Updated to krail-option-api:0.17.2.0 and Gradle wrapper to 4.4.1
+- Updated event bus via option-api
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated to krail-option-api:0.17.2.0 and Gradle wrapper to 4.4.1
+
+
+---
+
+Updated event bus via option-api
+
+
+---
+---
+
+# [0.10.3.0](https://github.com/davidsowerby/krail-i18n/tree/0.10.3.0) (2017-10-21)
 
 ## Summary
 
