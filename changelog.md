@@ -2,7 +2,31 @@
 # Change Log for krail-i18n
 
 
-# [0.10.6.0](https://github.com/davidsowerby/krail-i18n/tree/) (2018-01-11)
+# [0.11.0.0](https://github.com/davidsowerby/krail-i18n/tree/) (2018-04-03)
+
+## Summary
+
+- DefaultPatternSource reconstructs cache after deserializing
+- DefaultPatternSource is Serializable
+
+
+## Issues closed
+   None
+
+## Detail
+
+DefaultPatternSource reconstructs cache after deserializing
+
+
+---
+
+DefaultPatternSource is Serializable
+
+
+---
+---
+
+# [0.10.6.0](https://github.com/davidsowerby/krail-i18n/tree/0.10.6.0) (2018-01-11)
 
 ## Summary
 
