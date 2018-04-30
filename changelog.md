@@ -2,7 +2,25 @@
 # Change Log for krail-i18n
 
 
-# [0.11.0.0](https://github.com/davidsowerby/krail-i18n/tree/) (2018-04-03)
+# [0.11.1.0](https://github.com/davidsowerby/krail-i18n/tree/) (2018-04-30)
+
+## Summary
+
+- Update kotlin and option-api
+
+
+## Issues closed
+   None
+
+## Detail
+
+Update kotlin and option-api
+
+
+---
+---
+
+# [0.11.0.0](https://github.com/davidsowerby/krail-i18n/tree/0.11.0.0) (2018-04-03)
 
 ## Summary
 
@@ -114,7 +132,7 @@ Update option-api
 
 ## Summary
 
-- Fix [2](https://github.com/davidsowerby/krail-i18n/issues/2) OptionContext no longer parameterized
+- Fix [2](https://github.com/KrailOrg/krail-i18n/issues/2) OptionContext no longer parameterized
 - Correct gradle.properties
 - Updated dependencies
 
@@ -122,13 +140,13 @@ Update option-api
 ## Issues closed
 
 ### Fixes
-- [2](https://github.com/davidsowerby/krail-i18n/issues/2) KayTee build: Unit Test failed
+- [2](https://github.com/KrailOrg/krail-i18n/issues/2) KayTee build: Unit Test failed
  
 
 
 ## Detail
 
-Fix [2](https://github.com/davidsowerby/krail-i18n/issues/2) OptionContext no longer parameterized
+Fix [2](https://github.com/KrailOrg/krail-i18n/issues/2) OptionContext no longer parameterized
 
 
 ---
@@ -172,7 +190,7 @@ Removed duplicate dependency (already available through option-api).  Enabled ch
 
 ## Summary
 
-- Fix [1](https://github.com/davidsowerby/krail-i18n/issues/1) generateChangeLog set to false, this is first build
+- Fix [1](https://github.com/KrailOrg/krail-i18n/issues/1) generateChangeLog set to false, this is first build
 - Extracted from Krail core
 - Initial commit
 
@@ -180,13 +198,13 @@ Removed duplicate dependency (already available through option-api).  Enabled ch
 ## Issues closed
 
 ### Fixes
-- [1](https://github.com/davidsowerby/krail-i18n/issues/1) KayTee build: Generate Change Log failed
+- [1](https://github.com/KrailOrg/krail-i18n/issues/1) KayTee build: Generate Change Log failed
  
 
 
 ## Detail
 
-Fix [1](https://github.com/davidsowerby/krail-i18n/issues/1) generateChangeLog set to false, this is first build
+Fix [1](https://github.com/KrailOrg/krail-i18n/issues/1) generateChangeLog set to false, this is first build
 
 
 ---
