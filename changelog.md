@@ -2,7 +2,25 @@
 # Change Log for krail-i18n
 
 
-# [0.11.1.0](https://github.com/davidsowerby/krail-i18n/tree/) (2018-04-30)
+# [0.11.2.0](https://github.com/davidsowerby/krail-i18n/tree/) (2018-05-12)
+
+## Summary
+
+- Fixed serialisation for DefaultPatternCacheLoader
+
+
+## Issues closed
+   None
+
+## Detail
+
+Fixed serialisation for DefaultPatternCacheLoader
+
+
+---
+---
+
+# [0.11.1.0](https://github.com/davidsowerby/krail-i18n/tree/0.11.1.0) (2018-04-30)
 
 ## Summary
 
